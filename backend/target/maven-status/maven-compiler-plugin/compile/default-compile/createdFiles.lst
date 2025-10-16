@@ -1,0 +1,5 @@
+com/example/squares/service/SquareService.class
+com/example/squares/model/Square.class
+com/example/squares/repo/InMemorySquareRepository.class
+com/example/squares/web/SquareController.class
+com/example/squares/SquaresApplication.class

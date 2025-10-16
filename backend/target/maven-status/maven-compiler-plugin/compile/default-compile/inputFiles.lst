@@ -1,0 +1,5 @@
+/Users/aubpnz/Desktop/Lab/skazy-test/backend/src/main/java/com/example/squares/SquaresApplication.java
+/Users/aubpnz/Desktop/Lab/skazy-test/backend/src/main/java/com/example/squares/model/Square.java
+/Users/aubpnz/Desktop/Lab/skazy-test/backend/src/main/java/com/example/squares/repo/InMemorySquareRepository.java
+/Users/aubpnz/Desktop/Lab/skazy-test/backend/src/main/java/com/example/squares/service/SquareService.java
+/Users/aubpnz/Desktop/Lab/skazy-test/backend/src/main/java/com/example/squares/web/SquareController.java
